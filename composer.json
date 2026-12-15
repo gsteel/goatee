@@ -31,8 +31,8 @@
         }
     },
     "require-dev": {
-        "carthage-software/mago": "^1.65.1",
-        "infection/infection": "^0.35.15",
+        "carthage-software/mago": "^1.66.3",
+        "infection/infection": "^0.35.16",
         "phpunit/phpunit": "^13.5.2"
     },
     "autoload-dev": {
